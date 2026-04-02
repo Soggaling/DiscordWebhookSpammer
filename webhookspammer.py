@@ -7,7 +7,7 @@ def send_webhook_message(webhook_url, message):
     }
     response = requests.post(webhook_url, json=data)
     if response.status_code == 204:
-        print("message sent nigga")
+        print("message sent successfully")
     else:
         print(f"imagine your message failing but heres your error code: {response.status_code}")
 
